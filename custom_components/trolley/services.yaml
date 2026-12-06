@@ -1,0 +1,32 @@
+add_item:
+  fields:
+    name:
+      required: true
+      example: "Semi-skimmed milk"
+      selector:
+        text:
+    quantity:
+      example: "2 pints"
+      selector:
+        text:
+    note:
+      example: "Organic"
+      selector:
+        text:
+    shop:
+      example: "Lidl"
+      selector:
+        text:
+complete_item:
+  fields:
+    name:
+      required: true
+      example: "Milk"
+      selector:
+        text:
+clear_done:
+  fields:
+    shop:
+      example: "Lidl"
+      selector:
+        text:

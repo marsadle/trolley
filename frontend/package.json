@@ -1,0 +1,23 @@
+{
+  "name": "trolley-card",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lovelace card for the Trolley shopping list integration",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "dev": "node dev/serve.mjs"
+  },
+  "dependencies": {
+    "jsbarcode": "^3.12.1",
+    "lit": "^3.3.1",
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.9.3"
+  }
+}

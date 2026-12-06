@@ -1,0 +1,161 @@
+[
+  {
+    "id": "tesco",
+    "name": "Tesco",
+    "icon": "mdi:cart",
+    "color": "#00539f",
+    "section_order": ["fruit_veg", "bakery", "meat_fish", "dairy_eggs", "chilled", "food_cupboard", "world_foods", "breakfast", "snacks_sweets", "drinks", "baby", "health_beauty", "household", "pets", "frozen", "alcohol", "other"],
+    "loyalty": {
+      "name": "Clubcard",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your physical Clubcard or the one in the Tesco app. Code 128 is the most likely format, but it may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "sainsburys",
+    "name": "Sainsbury's",
+    "icon": "mdi:cart",
+    "color": "#f06c00",
+    "section_order": ["fruit_veg", "bakery", "meat_fish", "chilled", "dairy_eggs", "food_cupboard", "world_foods", "breakfast", "snacks_sweets", "drinks", "health_beauty", "baby", "household", "pets", "frozen", "alcohol", "other"],
+    "loyalty": {
+      "name": "Nectar",
+      "format": "code128",
+      "static": true,
+      "note": "Nectar works at Sainsbury's and Argos. Scan the barcode from your Nectar card or the Nectar app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "asda",
+    "name": "Asda",
+    "icon": "mdi:cart",
+    "color": "#78be20",
+    "section_order": ["fruit_veg", "bakery", "meat_fish", "chilled", "dairy_eggs", "food_cupboard", "world_foods", "breakfast", "snacks_sweets", "drinks", "alcohol", "frozen", "baby", "health_beauty", "household", "pets", "other"],
+    "loyalty": {
+      "name": "Asda Rewards",
+      "format": "qr",
+      "static": false,
+      "note": "Asda Rewards is app-only and the code is shown in the Asda Rewards app. We haven't confirmed whether it rotates, so a stored copy may not scan; open the app at the till if it doesn't."
+    }
+  },
+  {
+    "id": "morrisons",
+    "name": "Morrisons",
+    "icon": "mdi:cart",
+    "color": "#00563f",
+    "section_order": ["fruit_veg", "bakery", "meat_fish", "dairy_eggs", "chilled", "food_cupboard", "breakfast", "world_foods", "snacks_sweets", "drinks", "alcohol", "health_beauty", "baby", "household", "pets", "frozen", "other"],
+    "loyalty": {
+      "name": "More Card",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your My Morrisons More Card or in the Morrisons app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "aldi",
+    "name": "Aldi",
+    "icon": "mdi:storefront",
+    "color": "#001e78",
+    "section_order": ["fruit_veg", "bakery", "chilled", "meat_fish", "dairy_eggs", "food_cupboard", "breakfast", "world_foods", "snacks_sweets", "drinks", "alcohol", "household", "health_beauty", "baby", "pets", "frozen", "other"],
+    "loyalty": null
+  },
+  {
+    "id": "lidl",
+    "name": "Lidl",
+    "icon": "mdi:storefront",
+    "color": "#0050aa",
+    "section_order": ["bakery", "fruit_veg", "meat_fish", "dairy_eggs", "chilled", "food_cupboard", "breakfast", "world_foods", "snacks_sweets", "drinks", "alcohol", "household", "health_beauty", "baby", "pets", "frozen", "other"],
+    "loyalty": {
+      "name": "Lidl Plus",
+      "format": "qr",
+      "static": false,
+      "note": "Lidl Plus is a QR code in the Lidl Plus app, and it may rotate. Try a stored copy once at the till; if it won't scan, open the app instead."
+    }
+  },
+  {
+    "id": "coop",
+    "name": "Co-op",
+    "icon": "mdi:store",
+    "color": "#00b1e7",
+    "section_order": ["fruit_veg", "bakery", "chilled", "meat_fish", "dairy_eggs", "frozen", "food_cupboard", "breakfast", "world_foods", "snacks_sweets", "drinks", "household", "health_beauty", "baby", "pets", "alcohol", "other"],
+    "loyalty": {
+      "name": "Co-op Membership",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your Co-op Membership card or in the Co-op app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "waitrose",
+    "name": "Waitrose",
+    "icon": "mdi:basket",
+    "color": "#5c8018",
+    "section_order": ["fruit_veg", "bakery", "meat_fish", "dairy_eggs", "chilled", "food_cupboard", "world_foods", "breakfast", "snacks_sweets", "drinks", "alcohol", "frozen", "household", "health_beauty", "baby", "pets", "other"],
+    "loyalty": {
+      "name": "myWaitrose",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your myWaitrose card or in the Waitrose app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "ms",
+    "name": "M&S Food",
+    "icon": "mdi:basket",
+    "color": "#005f4b",
+    "section_order": ["fruit_veg", "bakery", "chilled", "meat_fish", "dairy_eggs", "food_cupboard", "breakfast", "world_foods", "snacks_sweets", "drinks", "alcohol", "frozen", "health_beauty", "household", "baby", "pets", "other"],
+    "loyalty": {
+      "name": "Sparks",
+      "format": "qr",
+      "static": false,
+      "note": "Sparks lives in the M&S app. We haven't confirmed the format or whether the code changes, so try a stored copy once at the till; if it won't scan, use the app, or try Code 128."
+    }
+  },
+  {
+    "id": "iceland",
+    "name": "Iceland",
+    "icon": "mdi:snowflake",
+    "color": "#d2212e",
+    "section_order": ["frozen", "fruit_veg", "bakery", "chilled", "meat_fish", "dairy_eggs", "food_cupboard", "breakfast", "world_foods", "snacks_sweets", "drinks", "alcohol", "household", "health_beauty", "baby", "pets", "other"],
+    "loyalty": {
+      "name": "Bonus Card",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your Iceland Bonus Card or in the Iceland app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "ocado",
+    "name": "Ocado",
+    "icon": "mdi:truck-delivery",
+    "color": "#6b2c91",
+    "section_order": ["fruit_veg", "bakery", "meat_fish", "dairy_eggs", "chilled", "food_cupboard", "world_foods", "breakfast", "snacks_sweets", "drinks", "alcohol", "baby", "health_beauty", "household", "pets", "frozen", "other"],
+    "loyalty": null
+  },
+  {
+    "id": "boots",
+    "name": "Boots",
+    "icon": "mdi:medical-bag",
+    "color": "#05054b",
+    "section_order": ["health_beauty", "baby", "household", "chilled", "drinks", "snacks_sweets", "bakery", "fruit_veg", "dairy_eggs", "meat_fish", "food_cupboard", "breakfast", "world_foods", "frozen", "alcohol", "pets", "other"],
+    "loyalty": {
+      "name": "Boots Advantage Card",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your Advantage Card or in the Boots app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  },
+  {
+    "id": "superdrug",
+    "name": "Superdrug",
+    "icon": "mdi:lipstick",
+    "color": "#e4007c",
+    "section_order": ["health_beauty", "baby", "household", "snacks_sweets", "drinks", "chilled", "pets", "food_cupboard", "breakfast", "bakery", "fruit_veg", "dairy_eggs", "meat_fish", "frozen", "world_foods", "alcohol", "other"],
+    "loyalty": {
+      "name": "Health & Beautycard",
+      "format": "code128",
+      "static": true,
+      "note": "Scan the barcode on your Health & Beautycard or in the Superdrug app. The format may vary; if the till won't scan it, try EAN-13 or QR."
+    }
+  }
+]

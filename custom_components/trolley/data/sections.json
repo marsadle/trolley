@@ -1,0 +1,19 @@
+[
+  {"id": "fruit_veg", "name": "Fruit & veg", "icon": "mdi:food-apple"},
+  {"id": "bakery", "name": "Bakery", "icon": "mdi:baguette"},
+  {"id": "meat_fish", "name": "Meat & fish", "icon": "mdi:food-steak"},
+  {"id": "dairy_eggs", "name": "Dairy & eggs", "icon": "mdi:cheese"},
+  {"id": "chilled", "name": "Chilled", "icon": "mdi:fridge-outline"},
+  {"id": "food_cupboard", "name": "Food cupboard", "icon": "mdi:pasta"},
+  {"id": "world_foods", "name": "World foods", "icon": "mdi:earth"},
+  {"id": "breakfast", "name": "Breakfast & spreads", "icon": "mdi:egg-fried"},
+  {"id": "snacks_sweets", "name": "Crisps, snacks & sweets", "icon": "mdi:candy"},
+  {"id": "drinks", "name": "Drinks, tea & coffee", "icon": "mdi:cup"},
+  {"id": "alcohol", "name": "Beer, wine & spirits", "icon": "mdi:glass-wine"},
+  {"id": "baby", "name": "Baby", "icon": "mdi:baby-bottle-outline"},
+  {"id": "health_beauty", "name": "Health & beauty", "icon": "mdi:medical-bag"},
+  {"id": "household", "name": "Household", "icon": "mdi:spray-bottle"},
+  {"id": "pets", "name": "Pets", "icon": "mdi:paw"},
+  {"id": "frozen", "name": "Frozen", "icon": "mdi:snowflake"},
+  {"id": "other", "name": "Other", "icon": "mdi:dots-horizontal"}
+]

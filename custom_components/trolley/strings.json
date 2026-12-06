@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trolley",
+        "description": "Set up Trolley, a shared shopping list sorted into supermarket sections."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Trolley is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "open_items": {
+        "name": "Open items"
+      }
+    }
+  },
+  "services": {
+    "add_item": {
+      "name": "Add item",
+      "description": "Adds an item to the trolley. It is sorted into a section automatically.",
+      "fields": {
+        "name": {"name": "Name", "description": "What to buy."},
+        "quantity": {"name": "Quantity", "description": "For example 2 pints."},
+        "note": {"name": "Note", "description": "For example organic."},
+        "shop": {"name": "Shop", "description": "Shop name or id. Leave empty for any shop."}
+      }
+    },
+    "complete_item": {
+      "name": "Complete item",
+      "description": "Ticks off the first open item with this name.",
+      "fields": {
+        "name": {"name": "Name", "description": "The item to tick off."}
+      }
+    },
+    "clear_done": {
+      "name": "Clear done items",
+      "description": "Removes ticked-off items.",
+      "fields": {
+        "shop": {"name": "Shop", "description": "Only clear items for this shop."}
+      }
+    }
+  }
+}
