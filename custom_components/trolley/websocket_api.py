@@ -18,6 +18,7 @@ from .store import TrolleyError, TrolleyStore
 Handler = Callable[[HomeAssistant, ActiveConnection, dict[str, Any], TrolleyStore], Awaitable[Any] | Any]
 
 OPT_STR = vol.Any(None, str)
+COLOUR = vol.Match(r"^#[0-9a-fA-F]{6}$")
 
 
 def _command(schema: dict[Any, Any]) -> Callable[[Handler], Any]:
@@ -130,7 +131,7 @@ def ws_suggest(hass, connection, msg, store: TrolleyStore):
         vol.Optional("preset_id"): OPT_STR,
         vol.Optional("name"): OPT_STR,
         vol.Optional("icon"): OPT_STR,
-        vol.Optional("color"): OPT_STR,
+        vol.Optional("color"): vol.Any(None, COLOUR),
     }
 )
 def ws_shop_add(hass, connection, msg, store: TrolleyStore):
@@ -143,7 +144,7 @@ def ws_shop_add(hass, connection, msg, store: TrolleyStore):
         vol.Required("shop_id"): str,
         vol.Optional("name"): str,
         vol.Optional("icon"): str,
-        vol.Optional("color"): str,
+        vol.Optional("color"): COLOUR,
         vol.Optional("section_order"): [str],
     }
 )

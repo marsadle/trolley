@@ -14,6 +14,18 @@ export function hueFor(text: string): number {
   return h;
 }
 
+const HEX_COLOUR = /^#[0-9a-f]{6}$/i;
+
+/** A colour that is safe to put in a style attribute, or undefined. */
+export function safeColour(value: unknown): string | undefined {
+  return typeof value === "string" && HEX_COLOUR.test(value) ? value : undefined;
+}
+
+/** Drop any shop colour that isn't a plain #rrggbb before it reaches a style string. */
+export function withSafeColours<T extends { color?: string }>(shops: T[]): T[] {
+  return shops.map((s) => ({ ...s, color: safeColour(s.color) }));
+}
+
 /** Black or white text for a given background colour. */
 export function contrastText(hex: string | undefined): string {
   const m = /^#?([0-9a-f]{6})$/i.exec(hex ?? "");

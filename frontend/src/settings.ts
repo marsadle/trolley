@@ -3,7 +3,7 @@ import { canScan, startScan } from "./scanner";
 import { STR } from "./strings";
 import { baseStyles } from "./styles";
 import { BARCODE_FORMATS, type BarcodeFormat, type HomeAssistant, type LoyaltyCard, type Presets, type Shop, type State } from "./types";
-import { errorMessage, fireEvent, sectionOrder } from "./util";
+import { errorMessage, fireEvent, sectionOrder, withSafeColours } from "./util";
 
 type Tab = "shops" | "sections" | "cards";
 
@@ -72,7 +72,7 @@ export class TrolleySettings extends LitElement {
       this._presetsRequested = true;
       this.hass
         .callWS<Presets>({ type: "trolley/presets" })
-        .then((p) => (this._presets = p))
+        .then((p) => (this._presets = { ...p, shops: withSafeColours(p.shops) }))
         .catch((err) => fireEvent(this, "error", err));
     }
   }

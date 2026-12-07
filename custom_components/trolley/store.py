@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 import copy
+import re
 from typing import Any
 import uuid
 
@@ -30,6 +31,16 @@ LOYALTY_FIELDS = ("name", "number", "format", "shop_id", "owner_only")
 
 class TrolleyError(HomeAssistantError):
     """Raised for invalid Trolley operations (unknown ids, bad input)."""
+
+
+HEX_COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def _check_colour(color: str | None) -> str | None:
+    """Only plain #rrggbb colours: the card puts them into style attributes."""
+    if color is not None and not HEX_COLOUR.match(color):
+        raise TrolleyError(f"Colour must be #rrggbb, got {color!r}")
+    return color
 
 
 def _new_id() -> str:
@@ -377,7 +388,7 @@ class TrolleyStore:
             "name": shop_name,
             "preset_id": preset_id,
             "icon": icon or preset.get("icon") or "mdi:cart",
-            "color": color or preset.get("color") or "#757575",
+            "color": _check_colour(color) or preset.get("color") or "#757575",
             "section_order": self._complete_order(preset.get("section_order") or self._default_order()),
         }
         self.shops.append(shop)
@@ -392,6 +403,8 @@ class TrolleyStore:
             changes["name"] = str(changes["name"]).strip()
             if not changes["name"]:
                 raise TrolleyError("Shop name is empty")
+        if "color" in changes:
+            _check_colour(changes["color"])
         if "section_order" in changes:
             changes["section_order"] = self._complete_order(list(changes["section_order"]))
         shop.update(changes)

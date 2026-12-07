@@ -23,6 +23,7 @@ import {
   initials,
   itemsForTab,
   subtitle,
+  withSafeColours,
 } from "./util";
 
 interface Toast {
@@ -157,7 +158,7 @@ export class TrolleyCard extends LitElement {
     this._conn = hass.connection;
     this._unsub = hass.connection
       .subscribeMessage<SubscriptionEvent>((msg) => {
-        if (msg?.state) this._state = msg.state;
+        if (msg?.state) this._state = { ...msg.state, shops: withSafeColours(msg.state.shops) };
       }, { type: "trolley/subscribe" })
       .catch((err) => {
         this._showError(err);
